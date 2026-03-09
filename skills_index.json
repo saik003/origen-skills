@@ -1,0 +1,13 @@
+{
+  "skills": [
+    {"name": "Tailwind CSS", "path": "tailwind-css", "description": "Tailwind CSS best practices and patterns", "category": "Frontend", "risk": "safe"},
+    {"name": "shadcn/ui Expert", "path": "shadcn-ui-expert", "description": "shadcn/ui component patterns and best practices", "category": "Frontend", "risk": "safe"},
+    {"name": "Next.js App Router", "path": "nextjs-app-router-patterns", "description": "Next.js App Router patterns, Server Components, layouts", "category": "Frontend", "risk": "safe"},
+    {"name": "FastAPI Async", "path": "fastapi-async-patterns", "description": "FastAPI async patterns for Python backend development", "category": "Backend", "risk": "safe"},
+    {"name": "Playwright Testing", "path": "playwright-testing", "description": "Playwright E2E testing patterns and automation", "category": "QA", "risk": "safe"},
+    {"name": "Docker Deployment", "path": "docker-deployment", "description": "Docker deployment patterns and CI/CD", "category": "DevOps", "risk": "safe"},
+    {"name": "GitHub Operations", "path": "github", "description": "GitHub CLI operations - issues, PRs, CI", "category": "DevOps", "risk": "safe"},
+    {"name": "Coding Best Practices", "path": "coding", "description": "General coding best practices and quality standards", "category": "General", "risk": "safe"},
+    {"name": "Find Skills", "path": "find-skills", "description": "Discover and install agent skills from skills.sh", "category": "General", "risk": "safe"}
+  ]
+}
